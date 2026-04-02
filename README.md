@@ -50,7 +50,6 @@ finance-backend/
 ├── package.json
 ├── .env.example       # Environment variables template
 ├── finance-backend.postman_collection.json
-├── README.md
 ```
 
 ---
